@@ -4,11 +4,12 @@ app = Flask(__name__)
 
 @app.route("/")
 def inicio():
-    return  render_template(
+    return  render_template (
         "index.html",
         titulo= "Meu site incrivel",
-        mensagem="Bem-vindo(a)",
-        autor="erick"
+        mensagem= "Bem-vindo(a)",
+        autor= "erick"
+    )
 
 if __name__ =="__main__":
     app.run(debug=True)

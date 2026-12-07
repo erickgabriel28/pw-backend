@@ -3,41 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ titulo }}</title>
+    <title>Galeria de imagens</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
-   <h1>{{ titulo }}</h1> 
-   <p>{{ mensagem }}</p>
+  
+    <h1>Minhas imagens</h1>
 
-   <table>
-    <thead>
-        <tr>
-            <th>Tecnologia</th>
-            <th>Camada</th>
-            <th>Status</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>Python + flask</td>
-            <td>Back-end</td>
-            <td>Ativo</td>
-        </tr>
-        <tr>
-            <td>HTMLS+Jinja2</td>
-            <td>Templates</td>
-            <td>Ativo</td>
-        </tr>
-        <tr>
-            <td>CSS</td>
-            <td>Estilização (Static)</td>
-            <td>Ativo</td>
-        </tr>
-    </tbody>
-   </table>
-   <footer>Feito por {{ autor }}</footer>
-
+    <div class="galeria">
+        <img src="{{ url_for('static', filename='imagens/carrinho.webp') }}" alt="carrinho bonito">
+        <img src="{{ url_for('static', filename='imagens/pato.webp') }}" alt="pato donald">
+    </div>
 
 </body>
 </html>
